@@ -36,4 +36,6 @@ Gem::Specification.new do |spec|
 
   # For more information and examples about making a new gem, check out our
   # guide at: https://bundler.io/guides/creating_gem.html
+  spec.signing_key = "/home/taq/.gemcert/gem-private_key.pem"
+  spec.cert_chain = ["gem-public_cert.pem"]
 end
